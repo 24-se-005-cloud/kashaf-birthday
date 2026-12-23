@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 19th Birthday Kashaf Eman ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe3ec, #f8d9ff, #e5e3ff);
+    color: #713c60;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 35px 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+    animation: appear 0.7s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    margin-bottom: 18px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 12px auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.75);
+    padding: 35px 25px;
+    border-radius: 25px;
+    max-width: 650px;
+    width: 100%;
+    box-shadow: 0 10px 35px #bd83b544;
+    border: 1px solid white;
+}
+
+button {
+    background: linear-gradient(135deg, #ed83ae, #b879d5);
+    color: white;
+    border: none;
+    padding: 14px 27px;
+    margin: 12px 6px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    box-shadow: 0 5px 18px #d28ab8;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 22px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+
+.question {
+    background: #fff1f7;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 18px;
+}
+
+.answer {
+    color: #a64d83;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+.reason {
+    background: #fff0f6;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reason:hover {
+    background: #fbd4e7;
+    transform: scale(1.03);
+}
+
+#cake {
+    font-size: 100px;
+    cursor: pointer;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-12px); }
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 13px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<section class="page active" id="page1">
+<div class="card content">
+
+<div style="font-size:55px;">🎀 💗 ✨</div>
+
+<h1>Hey Kashaf Eman!</h1>
+
+<h2>Someone has a little surprise for you...</h2>
+
+<p>
+Before you ask, yes, it's specially made for you.
+And no, it's not an ordinary birthday wish.
+</p>
+
+<p>
+Today is all about celebrating YOU!
+</p>
+
+<button onclick="nextPage(2)">
+Open Your Surprise 💌
+</button>
+
+<footer>Made with friendship and lots of love ♡</footer>
+
+</div>
+</section>
+
+
+<!-- PAGE 2 -->
+
+<section class="page" id="page2">
+<div class="card content">
+
+<h1>Let's Test Our Friendship! 😂</h1>
+
+<p>Okay Kashaf, let's see how well you know our friendship!</p>
+
+<div class="question">
+<h3>1. What's the best thing about having a best friend?</h3>
+<button onclick="answer('q1','Having someone who understands your craziness! 😂')">Someone who understands me</button>
+<button onclick="answer('q1','Exactly! Free entertainment forever! 🤣')">Free entertainment</button>
+<p class="answer" id="q1"></p>
+</div>
+
+<div class="question">
+<h3>2. What should a best friend always do?</h3>
+<button onclick="answer('q2','Correct! Best friends are always there! ❤️')">Stay supportive</button>
+<button onclick="answer('q2','Haha! Never-ending drama together! 😂')">Create unlimited drama</button>
+<p class="answer" id="q2"></p>
+</div>
+
+<div class="question">
+<h3>3. Are you ready to turn 19?</h3>
+<button onclick="answer('q3','19 looks beautiful on you! 🎂')">YESSS!</button>
+<button onclick="answer('q3','Too late! You're officially 19! 😂')">Can I stay 18?</button>
+<p class="answer" id="q3"></p>
+</div>
+
+<button onclick="nextPage(3)">Next Surprise 💗</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 3 -->
+
+<section class="page" id="page3">
+<div class="card content">
+
+<h1>A Little Appreciation 💐</h1>
+
+<p>
+Kashaf, sometimes we don't say these things,
+but that doesn't mean they aren't true.
+</p>
+
+<h2>19 Little Things For Your 19th Birthday</h2>
+
+<p>Tap the cards to discover your birthday compliments!</p>
+
+<div class="reason" onclick="reveal(this,'You have a beautiful smile. Never lose it! 😊')">
+🎀 Tap to reveal something
+</div>
+
+<div class="reason" onclick="reveal(this,'Your friendship is genuinely special. ❤️')">
+💗 Tap to reveal something
+</div>
+
+<div class="reason" onclick="reveal(this,'You make ordinary moments memorable! ✨')">
+🌸 Tap to reveal something
+</div>
+
+<div class="reason" onclick="reveal(this,'You deserve all the happiness in the world! 🥹')">
+🦋 Tap to reveal something
+</div>
+
+<div class="reason" onclick="reveal(this,'Never stop being your amazing self! 💕')">
+🌷 Tap to reveal something
+</div>
+
+<p style="font-size:14px;">
+And trust me, there are many more reasons!
+</p>
+
+<button onclick="nextPage(4)">One Last Thing... 🎁</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 4 -->
+
+<section class="page" id="page4">
+<div class="card content">
+
+<div style="font-size:50px;">🎉 🎂 🎉</div>
+
+<h1>HAPPY 19TH BIRTHDAY!</h1>
+
+<h2>Dear Kashaf Eman ❤️</h2>
+
+<div id="cake" onclick="celebrate()">🎂</div>
+
+<p>
+Finally, the day is here!
+</p>
+
+<p>
+I just want to say that I'm genuinely lucky
+to have a best friend like you.
+Thank you for all the laughs, memories,
+random conversations and crazy moments.
+</p>
+
+<p>
+May your 19th year bring you endless happiness,
+success, beautiful memories and everything
+your heart wishes for.
+</p>
+
+<h2>Never change, Bestie! 🥹💗</h2>
+
+<h1>Stay Happy, Stay Blessed! 🌸</h1>
+
+<p>
+With lots of friendship and best wishes,
+<br>
+<strong>Your Best Friend ❤️</strong>
+</p>
+
+<button onclick="celebrate()">Make a Birthday Wish ✨</button>
+
+<p id="finalMessage"></p>
+
+<footer>Designed specially for Kashaf Eman | 19th Birthday</footer>
+
+</div>
+</section>
+
+
+<script>
+
+function nextPage(number) {
+
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById('page' + number).classList.add('active');
+
+    window.scrollTo(0, 0);
+}
+
+function answer(id, message) {
+    document.getElementById(id).innerText = message;
+}
+
+function reveal(element, message) {
+    element.innerText = message;
+}
+
+function celebrate() {
+
+    document.getElementById('finalMessage').innerText =
+    "May all your dreams come true, Kashaf! Happy Birthday! ❤️";
+
+    for(let i = 0; i < 50; i++) {
+
+        let confetti = document.createElement('div');
+
+        confetti.innerText =
+        ['💗','🎉','✨','🌸','💕'][Math.floor(Math.random()*5)];
+
+        confetti.style.position = 'fixed';
+        confetti.style.left = Math.random()*100 + 'vw';
+        confetti.style.top = '-20px';
+        confetti.style.fontSize = '25px';
+        confetti.style.zIndex = '1000';
+        confetti.style.pointerEvents = 'none';
+
+        document.body.appendChild(confetti);
+
+        confetti.animate([
+            { transform: 'translateY(0) rotate(0deg)', opacity: 1 },
+            { transform: 'translateY(100vh) rotate(360deg)', opacity: 0 }
+        ], {
+            duration: 2500 + Math.random()*2000
+        });
+
+        setTimeout(() => confetti.remove(), 5000);
+    }
+}
+
+// Floating hearts
+
+setInterval(() => {
+
+    let heart = document.createElement('div');
+
+    heart.className = 'heart';
+    heart.innerText = ['💗','💕','🌸','✨'][Math.floor(Math.random()*4)];
+
+    heart.style.left = Math.random()*100 + 'vw';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 7000);
+
+}, 700);
+
+</script>
+
+</body>
+</html>
